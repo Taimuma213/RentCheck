@@ -56,3 +56,13 @@ Only the name, the identity result and Yes/No for "NID provided" and "Phone prov
 To test many homes and many pages quickly:
     python seed_demo_properties.py 70         (adds 70 demo homes)
     python seed_demo_properties.py --remove   (removes them again)
+
+## Final notes
+- Storage: JSON files in data/ (users, nid_records, properties, appointments) and uploaded files in static/uploads/.
+- Libraries: Flask, Flask-Login, pypdf (reads PDFs), fpdf2 (creates PDFs).
+- Prototype limits: no CSRF protection, JSON files are not safe for many users writing at the same time, uploaded files can be
+  opened by anyone who knows the link, PDF reports show non-Latin text (for example Bangla) as "?".
+  Use dummy files only and change app.secret_key before any real use.
+- Reset everything: delete data/users.json, data/properties.json, data/appointments.json and the folder static/uploads.
+
+    
