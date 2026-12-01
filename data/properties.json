@@ -1,0 +1,313 @@
+[
+  {
+    "id": 11575,
+    "owner": "rentor@demo.com",
+    "owner_name": "Demo Rentor",
+    "status": "published",
+    "photos": [
+      "uploads/flats/flat11575_1f831130ba_pexels-artbovich-7031621.jpg"
+    ],
+    "documents": {
+      "rental_agreement": null,
+      "utility_bill": null,
+      "ownership_paper": null,
+      "landlord_id_copy": null
+    },
+    "ownership": {
+      "format": null,
+      "name": "",
+      "address": ""
+    },
+    "agreement": {
+      "name": "",
+      "address": "",
+      "conditions": {
+        "Deposit refund": "Missing",
+        "Notice period": "Missing",
+        "Maintenance duty": "Missing"
+      }
+    },
+    "address": "House 12, Road 5, Mirpur 10, Dhaka",
+    "landlord_name": "Rahim Ahmed",
+    "landlord_phone": "01711000001",
+    "property_type": "Apartment",
+    "other_charge_description": "moyla bill",
+    "bedrooms": 2,
+    "washrooms": 2,
+    "balconies": 1,
+    "flat_size": 1100.0,
+    "rent": 25000.0,
+    "deposit": 50000.0,
+    "service_charge": 2000.0,
+    "utility": 3000.0,
+    "other_charges": 1000.0,
+    "identity": {
+      "full_name": "Rahim Ahmed",
+      "status": "Matched"
+    },
+    "crosscheck": {
+      "has_mismatch": false,
+      "problems": []
+    },
+    "identity_status": "Matched",
+    "risk": {
+      "level": "High",
+      "score": 70
+    },
+    "summary": [
+      [
+        "Identity",
+        "Matched"
+      ],
+      [
+        "Property info",
+        "Needs Review"
+      ],
+      [
+        "Cross-check",
+        "Clear"
+      ],
+      [
+        "Documents",
+        "Missing"
+      ]
+    ],
+    "recommendations": [
+      "Missing documents: Rental agreement, Utility bill, Ownership paper, Landlord ID copy",
+      "Unclear/missing terms: Deposit refund, Notice period, Maintenance duty"
+    ],
+    "published_at": "2026-11-20 20:45"
+  },
+  {
+    "id": 11576,
+    "owner": "rentor@demo.com",
+    "owner_name": "Demo Rentor",
+    "status": "published",
+    "photos": [
+      "uploads/flats/flat11576_1e3bd4b5f7_pexels-artbovich-7031621.jpg"
+    ],
+    "documents": {
+      "rental_agreement": {
+        "file": "uploads/documents/doc11576_rental_agreement_d4f50fd3e1_RentCheck_Assessment_Report_11575.pdf",
+        "original": "RentCheck_Assessment_Report_11575.pdf"
+      },
+      "utility_bill": null,
+      "ownership_paper": null,
+      "landlord_id_copy": null
+    },
+    "ownership": {
+      "format": null,
+      "name": "",
+      "address": ""
+    },
+    "agreement": {
+      "name": "Rahim Ahmed",
+      "address": "",
+      "conditions": {
+        "Deposit refund": "Unclear",
+        "Notice period": "Unclear",
+        "Maintenance duty": "Unclear"
+      }
+    },
+    "address": "House 12, Road 5, Mirpur 10, Dhaka",
+    "landlord_name": "Rahim Ahmed",
+    "landlord_phone": "01711000001",
+    "property_type": "Apartment",
+    "other_charge_description": "moyla bill",
+    "bedrooms": 2,
+    "washrooms": 2,
+    "balconies": 1,
+    "flat_size": 1100.0,
+    "rent": 20000.0,
+    "deposit": 20000.0,
+    "service_charge": 1000.0,
+    "utility": 2000.0,
+    "other_charges": 100.0,
+    "identity": {
+      "full_name": "Rahim Ahmed",
+      "status": "Matched"
+    },
+    "crosscheck": {
+      "has_mismatch": false,
+      "problems": []
+    },
+    "identity_status": "Matched",
+    "risk": {
+      "level": "High",
+      "score": 60
+    },
+    "summary": [
+      [
+        "Identity",
+        "Matched"
+      ],
+      [
+        "Property info",
+        "Needs Review"
+      ],
+      [
+        "Cross-check",
+        "Clear"
+      ],
+      [
+        "Documents",
+        "Missing"
+      ]
+    ],
+    "recommendations": [
+      "Missing documents: Utility bill, Ownership paper, Landlord ID copy",
+      "Unclear/missing terms: Deposit refund, Notice period, Maintenance duty"
+    ],
+    "published_at": "2026-11-22 15:49"
+  },
+  {
+    "id": 11577,
+    "owner": "rentor@demo.com",
+    "owner_name": "Demo Rentor",
+    "status": "published",
+    "photos": [
+      "uploads/flats/flat11577_31b3d2efa7_pexels-artbovich-7031621.jpg"
+    ],
+    "documents": {
+      "rental_agreement": null,
+      "utility_bill": null,
+      "ownership_paper": null,
+      "landlord_id_copy": null
+    },
+    "ownership": {
+      "format": null,
+      "name": "",
+      "address": ""
+    },
+    "agreement": {
+      "name": "",
+      "address": "",
+      "conditions": {
+        "Deposit refund": "Missing",
+        "Notice period": "Missing",
+        "Maintenance duty": "Missing"
+      }
+    },
+    "address": "House 12, Road 5, Mirpur 10, Dhaka",
+    "landlord_name": "Rahim Ahmed",
+    "landlord_phone": "01711000001",
+    "property_type": "Apartment",
+    "other_charge_description": "moyla bill",
+    "bedrooms": 2,
+    "washrooms": 2,
+    "balconies": 1,
+    "flat_size": 1100.0,
+    "rent": 20000.0,
+    "deposit": 20000.0,
+    "service_charge": 2000.0,
+    "utility": 1000.0,
+    "other_charges": 100.0,
+    "identity": {
+      "full_name": "Rahim Ahmed",
+      "status": "Matched"
+    },
+    "crosscheck": {
+      "has_mismatch": false,
+      "problems": []
+    },
+    "identity_status": "Matched",
+    "risk": {
+      "level": "High",
+      "score": 70
+    },
+    "summary": [
+      [
+        "Identity",
+        "Matched"
+      ],
+      [
+        "Property info",
+        "Needs Review"
+      ],
+      [
+        "Cross-check",
+        "Clear"
+      ],
+      [
+        "Documents",
+        "Missing"
+      ]
+    ],
+    "recommendations": [
+      "Missing documents: Rental agreement, Utility bill, Ownership paper, Landlord ID copy",
+      "Unclear/missing terms: Deposit refund, Notice period, Maintenance duty"
+    ],
+    "published_at": "2026-11-22 20:26"
+  },
+  {
+    "id": 11578,
+    "owner": "rentor@demo.com",
+    "owner_name": "Demo Rentor",
+    "status": "draft",
+    "photos": [
+      "uploads/flats/flat11578_c754347832_921407834_29743988065207630_9122919360755567792_n.jpg"
+    ],
+    "documents": {
+      "rental_agreement": {
+        "file": "uploads/documents/doc11578_rental_agreement_9e746a28a9_Rental_Agreement_Tanusree_Dash.pdf",
+        "original": "Rental_Agreement_Tanusree_Dash.pdf"
+      },
+      "utility_bill": {
+        "file": "uploads/documents/doc11578_utility_bill_1785170bc1_Home_Utility_Bills_Filled.pdf",
+        "original": "Home_Utility_Bills_Filled.pdf"
+      },
+      "ownership_paper": {
+        "file": "uploads/documents/doc11578_ownership_paper_63e061ad7f_Property_Valuation_Report_Tanusree_Dash.pdf",
+        "original": "Property_Valuation_Report_Tanusree_Dash.pdf"
+      },
+      "landlord_id_copy": {
+        "file": "uploads/documents/doc11578_landlord_id_copy_f62821297b_tanusree_dash_nid_dummy.pdf",
+        "original": "tanusree_dash_nid_dummy.pdf"
+      }
+    },
+    "ownership": {
+      "format": "Invalid Format",
+      "missing_fields": [
+        "Owner Name",
+        "Property Address",
+        "Deed Number",
+        "Registration Date"
+      ],
+      "name": "",
+      "address": ""
+    },
+    "agreement": {
+      "name": "",
+      "address": "Mohammadpur, Dhaka Witness 2",
+      "conditions": {
+        "Deposit refund": "Have",
+        "Notice period": "Have",
+        "Maintenance duty": "Missing"
+      }
+    },
+    "address": "House 12, Road 5, Mohammadpur, Dhaka",
+    "landlord_name": "Tanusree Dash",
+    "landlord_phone": "01701748913",
+    "property_type": "Apartment",
+    "other_charge_description": "trash bill",
+    "bedrooms": 2,
+    "washrooms": 1,
+    "balconies": 1,
+    "flat_size": 500.0,
+    "rent": 18000.0,
+    "deposit": 35976.0,
+    "service_charge": 2000.0,
+    "utility": 1930.0,
+    "other_charges": 200.0,
+    "identity": {
+      "full_name": "Tanusree Dash",
+      "status": "Matched"
+    },
+    "crosscheck": {
+      "has_mismatch": true,
+      "problems": [
+        "Property address does not match the agreement."
+      ]
+    }
+  }
+]

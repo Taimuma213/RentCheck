@@ -1,0 +1,14 @@
+[
+  {
+    "request_id": 1,
+    "property_id": 11575,
+    "property_title": "Mirpur 2 bed flat",
+    "landlord_email": "rentor@demo.com",
+    "tenant_name": "Sabbir Ahmed",
+    "tenant_email": "rentee@demo.com",
+    "nid_provided": "Yes",
+    "phone_provided": "Yes",
+    "identity_status": "Matched",
+    "created_at": "2026-11-22 19:45"
+  }
+]
